@@ -9,7 +9,7 @@
 
 Summary:	Library for reading public transport information
 Name:		kpublictransport
-Version:	26.08.3
+Version:	26.12.0
 Release:	%{?git:0.%{git}.}1
 Group:		Graphical desktop/KDE
 License:	GPLv2+
